@@ -38,6 +38,12 @@ export default function LandingMarkup() {
             </nav>
           </div>
           <div className="flex items-center gap-3 md:gap-5">
+            <a
+              href="/portal"
+              className="rounded-full border border-white/50 px-4 py-3 text-sm hover:bg-white hover:text-zinc-950 transition-colors"
+            >
+              Sign in
+            </a>
             <button
               id="theme-toggle"
               className="border border-white/50 rounded-full p-3 hover:bg-white hover:text-zinc-950 transition-colors"
